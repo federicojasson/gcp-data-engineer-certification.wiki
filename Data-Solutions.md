@@ -11,11 +11,11 @@ TODO
 
 Storage summary:
 - Persistent Disk: low-level storage, usually attached to virtual machines or containers.
-- Cloud Storage: TODO.
-- Cloud Bigtable: TODO.
-- Cloud Datastore: TODO.
-- Cloud SQL: TODO.
-- Cloud Spanner: TODO.
+- [Cloud Storage](https://github.com/federicojasson/gcp-data-engineer-certification/wiki/Cloud-Storage): TODO.
+- [Cloud Bigtable](https://github.com/federicojasson/gcp-data-engineer-certification/wiki/Cloud-Bigtable): TODO.
+- [Cloud Datastore](https://github.com/federicojasson/gcp-data-engineer-certification/wiki/Cloud-Datastore): TODO.
+- [Cloud SQL](https://github.com/federicojasson/gcp-data-engineer-certification/wiki/Cloud-SQL): TODO.
+- [Cloud Spanner](https://github.com/federicojasson/gcp-data-engineer-certification/wiki/Cloud-Spanner): TODO.
 - [BigQuery](https://github.com/federicojasson/gcp-data-engineer-certification/wiki/BigQuery): TODO.
 - Drive: TODO.
 
