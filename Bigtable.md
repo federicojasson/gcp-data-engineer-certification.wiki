@@ -1,3 +1,0 @@
-# Bigtable
-
-TODO
