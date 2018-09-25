@@ -5,6 +5,8 @@ TODO
 
 ## Storage Options
 
+[![Choosing your storage and database on Google Cloud Platform](https://img.youtube.com/vi/mmjuMyRBPO4/0.jpg)](https://www.youtube.com/watch?v=mmjuMyRBPO4)
+
 > Different applications and workloads require different storage and database solutions.
 
 ![Storage Options](https://cloud.google.com/images/storage-options/flowchart.svg)
