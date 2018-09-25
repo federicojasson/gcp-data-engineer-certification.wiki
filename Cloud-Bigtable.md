@@ -14,6 +14,10 @@ TODO
 
 ### Application Profiles
 
+> An application profile, or app profile, stores **settings that tell your Cloud Bigtable instance how to handle incoming requests from an application**. When one of your applications connects to a Cloud Bigtable instance, it can specify an app profile, and Cloud Bigtable uses that app profile for any requests that the application sends over that connection.
+
+App profiles are especially useful for instances that have 2 clusters, because they affect how applications communicate with an instance that uses replication. However, using them for single-cluster instances provides better monitoring capabilities, since it allows to separate **metrics by application**.
+
 TODO
 
 
